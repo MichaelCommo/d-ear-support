@@ -20,4 +20,4 @@ An internet connection is required to perform transcription.
 
 ## Contact
 If you have questions about this Privacy Policy, please contact:
-support@youremail.com
+d.ear.support@outlook.com
